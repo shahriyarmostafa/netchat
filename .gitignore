@@ -1,0 +1,14 @@
+# Private TLS key & local runtime artifacts
+certs/server.key
+certs/*.p12
+bans.txt
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Local tunnel binary
+tools/
+
+# Uploaded shared files
+uploads/
